@@ -130,6 +130,30 @@ Description: Applications graphiques hopOS : Missions, Bouclier, Anonymat, Coffr
  ligne).
  Les actions système passent par pkexec et une liste fermée d'actions.
 
+Package: hopos-applications
+Architecture: all
+Version: 1.2.5
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 391
+Depends: hopos-console (>= 2.2.0), hopos-radar (>= 2.2.0), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, python3-zeroconf, python3-cryptography, python3-yaml, pkexec, zenity
+Recommends: gnome-terminal | xfce4-terminal, mat2, gocryptfs
+Filename: pool/main/hopos-applications_1.2.5_all.deb
+Size: 205556
+MD5sum: 49edecee2839894425c7502efd428137
+SHA1: 25d9b44b1a4417e8117547ab8f0e1228b32a8d92
+SHA256: 3a693aa05086eb9b6115962d8de1a56a07755bea94d967dcdccf1ef5b2a9f92f
+SHA512: 22f8fc72ff0531284650a36ab118bd74ea7dfe8e78cacbe7496c48f506c6c3dcf613f49fc559b8df8eb636a89b7370f18cc61f39c47274979fde0df42c19fdd2
+Homepage: https://github.com/billy71-hope/hopos
+Description: Applications graphiques hopOS : Missions, Bouclier, Anonymat, Coffres, Salon, Centre, Académie
+ Interfaces graphiques de la console hopos : missions de pentest (périmètre,
+ notes, preuves, identifiants, checklists), sécurité du poste, anonymat,
+ coffres chiffrés, salon de discussion local éphémère, centre de contrôle,
+ Académie (apprendre le terminal, les réseaux, la cryptographie et les CTF hors
+ ligne).
+ Les actions système passent par pkexec et une liste fermée d'actions.
+
 Package: hopos-console
 Architecture: all
 Version: 2.2.1
@@ -292,6 +316,27 @@ MD5sum: c595072db0ec79b31656b23191e4e577
 SHA1: 3a1375b9f5f511b3f530120737eb86a8cc7a9bb6
 SHA256: 3c0cab91fc37fee2b578f65da00820641cbc79e476a61884131eb86ba18fe9cd
 SHA512: 278f8b4f924c6ed94aaf8cf492781b3d0c94f8c213c5de87ba0cb473678ab670f4886597e7f31e10d80b8c56280e653af4b72362f18f88e678f07059d15364f2
+Homepage: https://github.com/billy71-hope/hopos
+Description: Console « hopos » et sécurité du poste hopOS
+ Commande hopos (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
+ durcissement (hopos-harden), bouton panique, anonymat, rotation d'identité,
+ surveillance antivirus et USB, checklists de pentest.
+
+Package: hopos-console
+Architecture: all
+Version: 2.2.9
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 346
+Depends: python3 (>= 3.11), sudo, zenity
+Recommends: nftables, usbguard, aide, clamav, firejail, macchanger, conky-all, network-manager, wireguard-tools, network-manager-openvpn
+Filename: pool/main/hopos-console_2.2.9_all.deb
+Size: 175948
+MD5sum: 2e297b766af0b4cc691a578b99b80e86
+SHA1: dead03de5b0d272815096c3d0bdae76e5314dfee
+SHA256: ded6d214208918abec811123401dd1ca7fd54420c9aa58868ef4a9c88adc5f8e
+SHA512: 7d0ee58b2fea7aa11e154e011c3e01641c7ee7c7f69a6c87620c797135e25be823fe20119fedfe17f6e3446f7890c58a8d3558f9aa7bda5c932da6c5088a58a4
 Homepage: https://github.com/billy71-hope/hopos
 Description: Console « hopos » et sécurité du poste hopOS
  Commande hopos (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
